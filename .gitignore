@@ -1,0 +1,20 @@
+# Python Virtual Environment
+.venv/
+__pycache__/
+
+# Datasets and Generated Data
+data/
+*.jsonl
+
+# Models and Adapter Weights
+models/
+*.gguf
+*.safetensors
+*.bin
+
+# Third-party tools
+llama.cpp/
+
+# Other ML caching
+.cache/
+.huggingface/

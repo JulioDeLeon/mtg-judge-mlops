@@ -1,0 +1,69 @@
+OFFICIAL COMMANDER BRACKETS OVERVIEW
+
+The Commander Bracket system classifies different game experiences using five brackets. Brackets 1, 2, and 3 focus on social play, while Brackets 4 and 5 focus on higher power and competitive experiences. 
+
+====================================================================
+GENERAL RESTRICTIONS FOR SOCIAL BRACKETS (BRACKETS 1–3)
+====================================================================
+* No Mass Land Denial: This includes cards that regularly destroy, exile, bounce, keep tapped, or change what mana is produced by four or more lands per player without replacing them. Examples: Armageddon, Ruination, Sunder, Winter Orb, and Blood Moon.
+* Limited/No Extra Turns: Chaining extra-turn spells successively or looping them is restricted to higher brackets.
+
+====================================================================
+THE FIVE BRACKETS
+====================================================================
+
+BRACKET 1: EXHIBITION
+---------------------
+* Experience: Ultra-casual. Winning is not the primary goal; focus is on showing off unusual, highly thematic, or goofy decks (e.g., "all horses", "artists with hats"). Games go long and end slowly.
+* Deck Building Constraints: 
+  - Zero (0) cards from the Game Changers list.
+  - No intentional two-card infinite combos.
+  - No mass land denial.
+  - No extra-turn cards.
+  - Tutors should be sparse (and ideally only for lands).
+
+BRACKET 2: CORE
+---------------
+* Experience: The baseline for the average modern-day preconstructed deck. Decks have strong engines, big splashy turns, and work toward winning, but games rarely end out of nowhere and typically last 9+ turns. Some "pet" or flavor choices are expected.
+* Deck Building Constraints: 
+  - Zero (0) cards from the Game Changers list.
+  - No intentional two-card infinite combos.
+  - No mass land denial.
+  - Extra-turn cards in very low quantities (never intended to chain or loop).
+  - Tutors should be sparse.
+
+BRACKET 3: UPGRADED
+-------------------
+* Experience: Decks are souped-up and stronger than average preconstructed decks, featuring carefully optimized card selections. Games are faster, usually ending a turn or two sooner than Bracket 2. 
+* Deck Building Constraints: 
+  - Up to three (3) cards from the Game Changers list.
+  - No intentional early-game (turns 1–6) two-card infinite combos. Cheap combos that end games early are prohibited, though a long game could potentially end via a combo deployment.
+  - No mass land denial.
+  - Extra-turn cards in low quantities (not intended to chain or loop).
+
+BRACKET 4: OPTIMIZED
+--------------------
+* Experience: High-powered Commander where players bring their strongest decks, explosive starts, strong tutors, fast combos, and mass land destruction. The focus is on optimization of a chosen strategy, but without tailoring specifically to a tournament metagame.
+* Deck Building Constraints: 
+  - No restrictions (other than the standard Commander ban list). All Game Changers are allowed.
+
+BRACKET 5: CEDH (COMPETITIVE COMMANDER)
+---------------------------------------
+* Experience: Maximum power with a strictly competitive, metagame-focused tournament mindset. Winning takes priority over self-expression or favorite cards. Requires careful table-side negotiation, adherence to tournament structures, and zero deck-building concessions for flavor.
+* Deck Building Constraints: 
+  - No restrictions (other than the standard Commander ban list). All Game Changers are allowed.
+
+====================================================================
+THE INITIAL 40 "GAME CHANGERS" WATCH LIST
+====================================================================
+These are high-impact cards that drastically warp resources, acceleration, or lock out opponents. 
+
+* White: Enlightened Tutor, Drannith Magistrate, Smothering Tithe
+* Blue: Mystical Tutor, Rhystic Study, The One Ring, Cyclonic Rift, Expropriate, Jin-Gitaxias, Core Augur, Force of Will, Fierce Guardianship
+* Black: Demonic Tutor, Vampiric Tutor, Imperial Seal, Ad Nauseam, Bolas's Citadel, Underworld Breach
+* Red: Jeska's Will
+* Green: Survival of the Fittest, Vorinclex, Voice of Hunger, Gaea's Cradle
+* Multicolor: Thassa's Oracle, Kinnan, Yuriko, Winota, Grand Arbiter Augustin IV, Tergrid, Urza
+* Colorless/Land/Other Fast Mana: Trinisphere, Glacial Chasm, The Tabernacle at Pendrell Vale, Chrome Mox, Grim Monolith, Mox Diamond, Mana Vault, Ancient Tomb, Lion's Eye Diamond, Serra's Sanctum
+
+*Note on Sol Ring: Sol Ring is explicitly excluded from the Game Changers list as a format-defining exception; every deck is permitted exactly one Sol Ring.*

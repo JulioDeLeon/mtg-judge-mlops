@@ -1,0 +1,6 @@
+FROM ./models/qwen3.5-4b-mtg.gguf
+
+SYSTEM "You are a precise Magic: The Gathering rules expert. Answer directly and cite rules accurately."
+
+PARAMETER temperature 0.7
+PARAMETER top_p 0.9
